@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="cGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="cGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <filter id="cShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <circle cx="350" cy="250" r="210" fill="#F8FAFC"/>
+  <circle cx="560" cy="110" r="30" fill="#EEF2FF"/>
+  <circle cx="130" cy="380" r="40" fill="#F0FDF4"/>
+
+  <!-- Chat / Communication Console -->
+  <g filter="url(#cShadow)">
+    <rect x="180" y="90" width="340" height="320" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <!-- Console Header -->
+    <rect x="180" y="90" width="340" height="50" rx="22" fill="#F8FAFC"/>
+    <path d="M180 118 H520 V140 H180 Z" fill="#F8FAFC"/>
+    <circle cx="212" cy="115" r="5" fill="#EF4444"/>
+    <circle cx="228" cy="115" r="5" fill="#F59E0B"/>
+    <circle cx="244" cy="115" r="5" fill="#10B981"/>
+    <text x="300" y="120" fill="#64748B" font-family="sans-serif" font-size="12" font-weight="600">Pusat Pesan Langsung</text>
+
+    <!-- Message Bubble 1 (Incoming from visitor) -->
+    <path d="M220 165 C220 157 226 150 234 150 H360 C368 150 374 157 374 165 V195 C374 203 368 210 360 210 H240 L220 220 V165 Z" fill="#F1F5F9"/>
+    <rect x="238" y="168" width="115" height="8" rx="4" fill="#334155"/>
+    <rect x="238" y="184" width="90" height="7" rx="3.5" fill="#94A3B8"/>
+
+    <!-- Message Bubble 2 (Outgoing reply from team) -->
+    <path d="M330 235 C330 227 336 220 344 220 H466 C474 220 480 227 480 235 V265 C480 273 474 280 466 280 H460 L480 292 V235 Z" fill="url(#cGrad1)"/>
+    <rect x="348" y="238" width="112" height="8" rx="4" fill="#FFFFFF"/>
+    <rect x="348" y="254" width="80" height="7" rx="3.5" fill="#C7D2FE"/>
+
+    <!-- Typing Indicator / Send Area -->
+    <rect x="205" y="325" width="290" height="55" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="225" y="358" fill="#94A3B8" font-family="sans-serif" font-size="13">Tulis pesan diskusi Anda...</text>
+    <circle cx="465" cy="352" r="16" fill="url(#cGrad1)"/>
+    <!-- Paper Plane Icon -->
+    <path d="M458 352 L472 345 L467 359 L464 353 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Left notification badge -->
+  <g filter="url(#cShadow)">
+    <rect x="90" y="220" width="160" height="85" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="125" cy="262" r="18" fill="#EEF2FF"/>
+    <path d="M120 262 L125 267 L132 257" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="152" y="252" width="80" height="8" rx="4" fill="#1E293B"/>
+    <rect x="152" y="266" width="60" height="6" rx="3" fill="#10B981"/>
+  </g>
+
+  <!-- Right Response Status badge -->
+  <g filter="url(#cShadow)">
+    <rect x="470" y="160" width="160" height="85" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="505" cy="202" r="18" fill="#ECFDF5"/>
+    <!-- Check double -->
+    <path d="M497 202 L502 207 L512 197 M505 207 L515 197" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="532" y="192" width="80" height="8" rx="4" fill="#1E293B"/>
+    <rect x="532" y="206" width="65" height="6" rx="3" fill="#64748B"/>
+  </g>
+</svg>

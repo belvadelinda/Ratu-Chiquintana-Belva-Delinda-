@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avBg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="cardigan3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <clipPath id="circleClip3">
+      <circle cx="150" cy="150" r="140"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip3)">
+    <rect width="300" height="300" fill="url(#avBg3)"/>
+
+    <!-- Male Architect / Strategist Portrait -->
+    <!-- Coat / Cardigan -->
+    <path d="M70 300 C70 230 100 215 150 215 C200 215 230 230 230 300 Z" fill="url(#cardigan3)"/>
+    <!-- Inner White Tee -->
+    <path d="M130 215 C130 238 170 238 170 215 Z" fill="#F8FAFC"/>
+
+    <!-- Neck -->
+    <rect x="136" y="165" width="28" height="30" rx="4" fill="#F59E0B"/>
+
+    <!-- Head -->
+    <ellipse cx="150" cy="135" rx="40" ry="48" fill="#FCD34D"/>
+
+    <!-- Short Neat Hair -->
+    <path d="M108 130 C108 80 130 68 150 68 C175 68 192 80 192 120 C192 135 186 142 186 142 C180 115 168 100 150 100 C132 100 118 115 108 130 Z" fill="#292524"/>
+
+    <!-- Eyes -->
+    <circle cx="134" cy="133" r="3.2" fill="#1C1917"/>
+    <circle cx="166" cy="133" r="3.2" fill="#1C1917"/>
+    <!-- Eyebrows -->
+    <line x1="126" y1="124" x2="142" y2="124" stroke="#292524" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="158" y1="124" x2="174" y2="124" stroke="#292524" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Beard / Goatee trim -->
+    <path d="M142 168 Q150 174 158 168" stroke="#78350F" stroke-width="2.5" fill="none"/>
+    <ellipse cx="150" cy="173" rx="8" ry="3" fill="#78350F" opacity="0.4"/>
+
+    <!-- Friendly Smile -->
+    <path d="M143 157 Q150 162 157 157" stroke="#78350F" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="150" cy="150" r="140" fill="none" stroke="#0D9488" stroke-width="4"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="blazer2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="circleClip2">
+      <circle cx="150" cy="150" r="140"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip2)">
+    <rect width="300" height="300" fill="url(#avBg2)"/>
+
+    <!-- Professional Female UI/UX Designer Portrait -->
+    <!-- Blazer & Top -->
+    <path d="M70 300 C70 230 100 215 150 215 C200 215 230 230 230 300 Z" fill="url(#blazer2)"/>
+    <!-- Inner Silk Blouse -->
+    <path d="M125 215 L150 250 L175 215 Z" fill="#F8FAFC"/>
+    
+    <!-- Long Hair Backing -->
+    <path d="M100 130 C100 210 120 250 120 250 C120 250 180 250 180 250 C180 250 200 210 200 130 Z" fill="#312E81"/>
+
+    <!-- Neck -->
+    <rect x="137" y="165" width="26" height="30" rx="4" fill="#FBBF24"/>
+
+    <!-- Head -->
+    <ellipse cx="150" cy="135" rx="38" ry="46" fill="#FDE68A"/>
+
+    <!-- Modern Front Hair / Bun -->
+    <path d="M108 135 C108 80 130 70 150 70 C170 70 192 80 192 135 C185 110 160 95 150 95 C140 95 115 110 108 135 Z" fill="#1E1B4B"/>
+
+    <!-- Eyes -->
+    <circle cx="136" cy="132" r="3.5" fill="#1E293B"/>
+    <circle cx="164" cy="132" r="3.5" fill="#1E293B"/>
+    <!-- Eyelashes -->
+    <path d="M131 127 Q136 124 141 127" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M159 127 Q164 124 169 127" stroke="#1E293B" stroke-width="2" fill="none"/>
+
+    <!-- Soft Cheeks -->
+    <circle cx="127" cy="144" r="6" fill="#F472B6" opacity="0.4"/>
+    <circle cx="173" cy="144" r="6" fill="#F472B6" opacity="0.4"/>
+
+    <!-- Warm Professional Smile -->
+    <path d="M143 156 Q150 163 157 156" stroke="#B45309" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="150" cy="150" r="140" fill="none" stroke="#EC4899" stroke-width="4"/>
+</svg>

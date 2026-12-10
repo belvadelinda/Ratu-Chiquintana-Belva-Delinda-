@@ -1,0 +1,197 @@
+/* Custom Style for Ratu Chiquintana Belva Delinda - Aesthetic Soft Pink Light Theme */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --bg-primary: #FFF9FA;
+  --bg-secondary: #FFF0F3;
+  --bg-card: #FFFFFF;
+  
+  --text-main: #331B29;
+  --text-muted: #6B4E60;
+  
+  --pink-primary: #EC4899;
+  --pink-hover: #DB2777;
+  --pink-light: #FCE7F3;
+  --pink-soft: #FFF1F2;
+  --rose-accent: #FB7185;
+  --lavender-accent: #E9D5FF;
+  --border-pink: #FBCFE8;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--bg-primary);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-serif-title {
+  font-family: var(--font-serif);
+}
+
+/* Glassmorphism with Pink Hue */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(251, 207, 232, 0.7);
+}
+
+/* Light Pink Aesthetic Cards */
+.pink-card {
+  background: #FFFFFF;
+  border: 1px solid #FCE7F3;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 15px -2px rgba(244, 114, 182, 0.08), 0 2px 6px -1px rgba(244, 114, 182, 0.04);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pink-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 25px -4px rgba(236, 72, 153, 0.15), 0 8px 10px -6px rgba(236, 72, 153, 0.08);
+  border-color: #F472B6;
+}
+
+/* Ambient Soft Pink Glows */
+.pink-glow-1 {
+  position: absolute;
+  top: -5%;
+  left: 10%;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(244, 114, 182, 0.18) 0%, rgba(255, 241, 242, 0) 70%);
+  filter: blur(65px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pink-glow-2 {
+  position: absolute;
+  top: 25%;
+  right: 5%;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(251, 113, 133, 0.15) 0%, rgba(255, 241, 242, 0) 70%);
+  filter: blur(60px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Buttons */
+.btn-pink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #EC4899 0%, #F43F5E 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  padding: 0.8rem 1.6rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 15px 0 rgba(236, 72, 153, 0.35);
+  transition: all 0.25s ease;
+}
+
+.btn-pink:hover {
+  background: linear-gradient(135deg, #DB2777 0%, #E11D48 100%);
+  box-shadow: 0 6px 20px 0 rgba(236, 72, 153, 0.45);
+  transform: translateY(-2px);
+}
+
+.btn-pink-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #FFFFFF;
+  color: #BE185D;
+  font-weight: 600;
+  padding: 0.8rem 1.6rem;
+  border-radius: 9999px;
+  border: 1.5px solid #FBCFE8;
+  box-shadow: 0 2px 6px 0 rgba(244, 114, 182, 0.1);
+  transition: all 0.25s ease;
+}
+
+.btn-pink-secondary:hover {
+  background-color: #FFF1F2;
+  border-color: #F472B6;
+  transform: translateY(-2px);
+}
+
+/* Badges */
+.badge-pink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  background-color: #FCE7F3;
+  color: #9D174D;
+  border: 1px solid #FBCFE8;
+}
+
+.badge-sparkle {
+  background: linear-gradient(135deg, #FFF1F2 0%, #FCE7F3 100%);
+  color: #BE185D;
+  border: 1px solid #F9A8D4;
+}
+
+/* Photo Frame with Pink Aesthetic Glow */
+.photo-aesthetic-frame {
+  position: relative;
+  border-radius: 2rem;
+  padding: 0.5rem;
+  background: linear-gradient(135deg, #F472B6 0%, #FDA4AF 50%, #C084FC 100%);
+  box-shadow: 0 20px 35px -5px rgba(236, 72, 153, 0.3), 0 10px 15px -5px rgba(236, 72, 153, 0.15);
+}
+
+.photo-aesthetic-inner {
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+/* Floating animation */
+@keyframes softFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.5deg);
+  }
+}
+
+.animate-soft-float {
+  animation: softFloat 5s ease-in-out infinite;
+}
+
+/* Interactive message board note */
+.guest-note {
+  background: #FFFDFD;
+  border: 1px dashed #F472B6;
+  border-radius: 1rem;
+  transition: all 0.2s ease;
+}
+
+.guest-note:hover {
+  background: #FFF1F2;
+  transform: scale(1.02);
+}
+
+.modal-overlay {
+  background: rgba(74, 14, 46, 0.35);
+  backdrop-filter: blur(5px);
+}

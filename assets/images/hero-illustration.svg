@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#1E1B4B" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background Decorative Shapes -->
+  <circle cx="400" cy="300" r="260" fill="url(#bgGrad)" opacity="0.6"/>
+  <circle cx="680" cy="140" r="45" fill="#C7D2FE" opacity="0.5"/>
+  <circle cx="120" cy="460" r="35" fill="#BAE6FD" opacity="0.5"/>
+  <rect x="650" y="440" width="60" height="60" rx="16" fill="#FDE68A" opacity="0.4" transform="rotate(25 680 470)"/>
+
+  <!-- Main Central Browser Window -->
+  <g filter="url(#shadow)">
+    <rect x="180" y="110" width="460" height="320" rx="20" fill="url(#cardGrad)" stroke="#E2E8F0" stroke-width="2"/>
+    <!-- Browser Top Bar -->
+    <rect x="180" y="110" width="460" height="42" rx="20" fill="#F1F5F9"/>
+    <path d="M180 132 H640 V152 H180 Z" fill="#F1F5F9"/>
+    <circle cx="210" cy="131" r="5" fill="#EF4444"/>
+    <circle cx="226" cy="131" r="5" fill="#F59E0B"/>
+    <circle cx="242" cy="131" r="5" fill="#10B981"/>
+    <!-- Search Bar -->
+    <rect x="270" y="121" width="260" height="20" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="285" y="128" width="120" height="6" rx="3" fill="#94A3B8"/>
+
+    <!-- Inside Browser Content -->
+    <!-- Hero Mockup -->
+    <rect x="210" y="170" width="180" height="14" rx="4" fill="#1E293B"/>
+    <rect x="210" y="192" width="220" height="8" rx="4" fill="#94A3B8"/>
+    <rect x="210" y="206" width="160" height="8" rx="4" fill="#CBD5E1"/>
+
+    <!-- Small Action Buttons -->
+    <rect x="210" y="226" width="70" height="24" rx="6" fill="url(#indigoGrad)"/>
+    <rect x="290" y="226" width="70" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Mockup Grid Columns -->
+    <rect x="210" y="270" width="120" height="130" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="270" cy="305" r="18" fill="#EEF2FF"/>
+    <path d="M264 305 L276 305 M270 299 L270 311" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="230" y="335" width="80" height="8" rx="4" fill="#334155"/>
+    <rect x="225" y="352" width="90" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="235" y="364" width="70" height="6" rx="3" fill="#CBD5E1"/>
+
+    <rect x="350" y="270" width="120" height="130" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="410" cy="305" r="18" fill="#F0FDF4"/>
+    <path d="M403 306 L408 311 L418 299" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="370" y="335" width="80" height="8" rx="4" fill="#334155"/>
+    <rect x="365" y="352" width="90" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="375" y="364" width="70" height="6" rx="3" fill="#CBD5E1"/>
+
+    <rect x="490" y="270" width="120" height="130" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="550" cy="305" r="18" fill="#F0F9FF"/>
+    <rect x="542" y="297" width="16" height="16" rx="4" stroke="#0284C7" stroke-width="2"/>
+    <rect x="510" y="335" width="80" height="8" rx="4" fill="#334155"/>
+    <rect x="505" y="352" width="90" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="515" y="364" width="70" height="6" rx="3" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Floating Analytics Card (Left) -->
+  <g filter="url(#shadow)">
+    <rect x="80" y="220" width="180" height="140" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="115" cy="255" r="16" fill="#ECFDF5"/>
+    <path d="M109 255 L113 259 L122 250" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="140" y="248" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="140" y="262" width="60" height="6" rx="3" fill="#94A3B8"/>
+    <!-- Mini Bar Chart -->
+    <rect x="105" y="325" width="14" height="20" rx="3" fill="#CBD5E1"/>
+    <rect x="127" y="310" width="14" height="35" rx="3" fill="#93C5FD"/>
+    <rect x="149" y="295" width="14" height="50" rx="3" fill="#6366F1"/>
+    <rect x="171" y="285" width="14" height="60" rx="3" fill="url(#indigoGrad)"/>
+    <rect x="193" y="300" width="14" height="45" rx="3" fill="#818CF8"/>
+    <rect x="215" y="290" width="14" height="55" rx="3" fill="url(#skyGrad)"/>
+  </g>
+
+  <!-- Floating Profile Badge Card (Right) -->
+  <g filter="url(#shadow)">
+    <rect x="540" y="320" width="200" height="150" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="585" cy="365" r="24" fill="#EEF2FF"/>
+    <circle cx="585" cy="358" r="9" fill="#4F46E5"/>
+    <path d="M570 378 Q585 368 600 378" fill="#4F46E5"/>
+    <rect x="620" y="355" width="95" height="10" rx="4" fill="#1E293B"/>
+    <rect x="620" y="372" width="70" height="6" rx="3" fill="#059669"/>
+    
+    <line x1="560" y1="405" x2="720" y2="405" stroke="#F1F5F9" stroke-width="1"/>
+    <rect x="560" y="420" width="140" height="7" rx="3.5" fill="#64748B"/>
+    <rect x="560" y="435" width="90" height="7" rx="3.5" fill="#CBD5E1"/>
+    <circle cx="715" cy="428" r="8" fill="#10B981"/>
+    <path d="M712 428 L714 430 L718 426" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Speed & Rocket Icon Floating Badge -->
+  <g filter="url(#shadow)">
+    <circle cx="560" cy="110" r="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M555 125 C555 125 558 115 565 105 C572 95 575 92 575 92 C575 92 572 95 562 102 C552 109 542 112 542 112 L548 118 L555 125 Z" fill="url(#indigoGrad)"/>
+    <path d="M545 122 L540 128 L547 127 Z" fill="#F59E0B"/>
+    <circle cx="563" cy="103" r="3" fill="#FFFFFF"/>
+  </g>
+</svg>

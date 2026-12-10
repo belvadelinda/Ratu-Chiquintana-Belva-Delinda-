@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belva | Siswi SMK Telkom Malang - X TKJ 2</title>
+  <meta name="description" content="Website profil personal resmi Belva (Ratu Chiquintana Belva Delinda), siswi SMK Telkom Malang kelas X TKJ 2. Berisi About Me, motivasi pelajar, kepribadian, dan kotak pesan bernuansa soft pink.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pink: {
+              50: '#FDF2F8',
+              100: '#FCE7F3',
+              200: '#FBCFE8',
+              300: '#F9A8D4',
+              400: '#F472B6',
+              500: '#EC4899',
+              600: '#DB2777',
+              700: '#BE185D',
+              800: '#9D174D',
+              900: '#831843',
+            },
+            rose: {
+              50: '#FFF1F2',
+              100: '#FFE4E6',
+              200: '#FECDD3',
+              500: '#F43F5E',
+              600: '#E11D48',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#FFF9FA] text-[#331B29] min-h-screen flex flex-col relative selection:bg-pink-200 selection:text-pink-900">
+
+  <!-- Ambient Soft Pink Glows -->
+  <div class="pink-glow-1"></div>
+  <div class="pink-glow-2"></div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo / Personal Identity -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-pink-500 via-rose-400 to-pink-300 flex items-center justify-center text-white shadow-md shadow-pink-200 group-hover:scale-105 transition-transform">
+            <i data-lucide="heart" class="w-5 h-5 fill-white"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-extrabold text-lg text-[#331B29] tracking-tight">BELVA DELINDA</span>
+            <span class="text-[10px] font-semibold text-pink-600 -mt-0.5 tracking-wider uppercase">SMK Telkom Malang &bull; X TKJ 2</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="nav-link text-sm font-bold text-pink-600 transition-colors">Halaman Utama</a>
+          <a href="profil.html" class="nav-link text-sm font-medium text-slate-600 hover:text-pink-600 transition-colors">About Me &amp; Profil</a>
+          <a href="kontak.html" class="nav-link text-sm font-medium text-slate-600 hover:text-pink-600 transition-colors">Kirim Pesan</a>
+        </nav>
+
+        <!-- CTA Action Button -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#kirim-pesan" class="btn-pink text-xs uppercase tracking-wider py-2.5 px-5">
+            <i data-lucide="message-circle-heart" class="w-4 h-4"></i>
+            <span>Sapa Belva</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Trigger -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-pink-700 hover:bg-pink-50 transition-colors" aria-label="Buka menu navigasi">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-b border-pink-200 bg-white/95 backdrop-blur-md px-4 pt-3 pb-6 space-y-3">
+      <div class="flex justify-between items-center pb-2 border-b border-pink-100">
+        <span class="text-xs font-semibold uppercase tracking-wider text-pink-500">Menu Navigasi</span>
+        <button id="mobile-menu-close" class="p-1 rounded text-pink-600 hover:bg-pink-50">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <a href="index.html" class="block px-3 py-2 rounded-xl text-base font-bold text-pink-600 bg-pink-50">Halaman Utama</a>
+      <a href="profil.html" class="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-pink-50/50">About Me &amp; Profil</a>
+      <a href="kontak.html" class="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-pink-50/50">Kirim Pesan</a>
+      <div class="pt-2">
+        <a href="#kirim-pesan" class="btn-pink w-full text-center py-2.5 text-sm">
+          <span>Kirim Pesan untuk Belva</span>
+          <i data-lucide="heart" class="w-4 h-4 ml-1"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-grow">
+
+    <!-- HERO SECTION: FOTO BELVA, SEKOLAH & SAMBUTAN -->
+    <section class="relative pt-12 pb-16 lg:pt-20 lg:pb-24 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Column: Penjelasan Semi-Formal & About Me Snippet -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-sparkle text-xs sm:text-sm font-semibold shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-pink-500 animate-ping"></span>
+              <span>🏫 Siswi SMK Telkom Malang &bull; Kelas X TKJ 2</span>
+            </div>
+
+            <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#331B29] tracking-tight leading-[1.18]">
+              Halo, Saya <br class="hidden sm:inline">
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 via-rose-500 to-pink-500">
+                Belva
+              </span>
+              <span class="block text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-800 mt-1">
+                (Ratu Chiquintana Belva Delinda)
+              </span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Selamat datang di website profil saya! Saya adalah siswi di <strong>SMK Telkom Malang</strong>, saat ini menempuh pendidikan di kelas <strong>X TKJ 2</strong> (Teknik Komputer dan Jaringan). Di ruang digital ini, saya berbagi seputar minat belajar, kepribadian, serta motivasi positif untuk teman-teman pelajar.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+              <a href="profil.html" class="btn-pink w-full sm:w-auto px-8 py-3.5 text-base">
+                <span>Kenali Belva (About Me)</span>
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+              </a>
+              <a href="#kirim-pesan" class="btn-pink-secondary w-full sm:w-auto px-8 py-3.5 text-base">
+                <span>Kirimkan Pesan untuk Belva</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <!-- Identity Badges Preview -->
+            <div class="pt-6 border-t border-pink-200/80 flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+              <span class="text-xs font-semibold text-pink-700">Status:</span>
+              <span class="badge-pink text-xs">🎒 SMK Telkom Malang</span>
+              <span class="badge-pink text-xs">💻 Kelas X TKJ 2</span>
+              <span class="badge-pink text-xs">🌸 Pecinta Estetika Pink</span>
+            </div>
+
+          </div>
+
+          <!-- Right Column: FOTO RESMI BELVA (Aesthetic Pink Frame) -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-sm sm:max-w-md">
+              
+              <!-- Aesthetic Glowing Photo Frame -->
+              <div class="photo-aesthetic-frame animate-soft-float">
+                <div class="photo-aesthetic-inner aspect-[3/4] relative">
+                  <!-- Foto Belva -->
+                  <img 
+                    src="assets/images/foto-ratu.jpg" 
+                    alt="Foto Profil Belva (Ratu Chiquintana Belva Delinda)" 
+                    class="w-full h-full object-cover object-top select-none"
+                    loading="eager"
+                  >
+                  <!-- Soft Pink Vignette Overlay at the bottom -->
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex flex-col justify-end p-6 text-white text-left">
+                    <span class="text-xs uppercase tracking-widest text-pink-300 font-semibold">SMK Telkom Malang</span>
+                    <h3 class="text-xl sm:text-2xl font-bold font-heading">Belva Delinda</h3>
+                    <p class="text-xs text-pink-200">Kelas X TKJ 2 &bull; Ratu Chiquintana</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Sticker Badge -->
+              <div class="absolute -bottom-4 -left-3 sm:-left-6 bg-white/95 backdrop-blur-md border border-pink-200 py-3 px-4 rounded-2xl shadow-xl flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-pink-100 text-pink-600 flex items-center justify-center text-lg">
+                  💻
+                </div>
+                <div class="text-left">
+                  <div class="text-xs font-bold text-[#331B29]">SMK Telkom Malang</div>
+                  <div class="text-[11px] text-pink-600 font-medium">Kelas X TKJ 2</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: ABOUT ME (RINGKASAN SINGKAT & KELAS) -->
+    <section class="py-16 bg-white border-y border-pink-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 badge-pink">
+              <i data-lucide="smile" class="w-3.5 h-3.5"></i>
+              <span>ABOUT ME &bull; KISAH BELVA</span>
+            </div>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-[#331B29] tracking-tight">
+              Siswi SMK Telkom Malang yang Gemar Belajar &amp; Berkarya
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Nama lengkap saya adalah <strong>Ratu Chiquintana Belva Delinda</strong>, dan teman-teman biasa menyapa saya dengan panggilan <strong>Belva</strong>. Saat ini saya menimba ilmu di <strong>SMK Telkom Malang</strong> dan berada di kelas <strong>X TKJ 2</strong> (Teknik Komputer dan Jaringan).
+            </p>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Di jurusan TKJ, saya belajar tentang dasar-dasar jaringan komputer, perangkat keras, dan teknologi digital. Di samping kegiatan belajar di sekolah, saya sangat menyukai dunia estetika visual, catatan belajar yang rapi bertema soft pink, serta berbagi semangat positif kepada sesama pelajar.
+            </p>
+            
+            <div class="pt-2">
+              <a href="profil.html" class="inline-flex items-center gap-2 text-sm font-bold text-pink-600 hover:text-pink-800 transition-colors">
+                <span>Baca kisah lengkap sekolah &amp; kepribadian Belva</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Personality Attributes Grid -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            
+            <div class="pink-card p-5 bg-[#FFF9FA]">
+              <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-3">
+                🎒
+              </div>
+              <h4 class="font-heading font-bold text-base text-[#331B29]">SMK Telkom Malang</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Bangga menjadi bagian dari keluarga besar SMK Telkom Malang, belajar mandiri dan berkarakter unggul.
+              </p>
+            </div>
+
+            <div class="pink-card p-5 bg-[#FFF9FA]">
+              <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-3">
+                💻
+              </div>
+              <h4 class="font-heading font-bold text-base text-[#331B29]">Kelas X TKJ 2</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Fokus mendalami dunia teknik komputer, arsitektur jaringan, serta eksplorasi teknologi masa depan.
+              </p>
+            </div>
+
+            <div class="pink-card p-5 bg-[#FFF9FA]">
+              <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-3">
+                🌷
+              </div>
+              <h4 class="font-heading font-bold text-base text-[#331B29]">Empatik &amp; Hangat</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Menjadi pendengar yang baik bagi sahabat, menghargai sesama, dan senang menyebarkan kebaikan kecil.
+              </p>
+            </div>
+
+            <div class="pink-card p-5 bg-[#FFF9FA]">
+              <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center text-xl mb-3">
+                ✨
+              </div>
+              <h4 class="font-heading font-bold text-base text-[#331B29]">Estetis &amp; Rapi</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Menyukai keteraturan, palet warna pastel yang lembut, dan ruang belajar yang nyaman serta bersih.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION KHUSUS: KATA-KATA MOTIVASI BARU UNTUK PELAJAR -->
+    <section class="py-20 bg-[#FFF5F7] relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="badge-pink mb-3">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+            Ruang Semangat Pelajar
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-[#331B29] tracking-tight">
+            Kata-Kata Motivasi &amp; Pengingat Hangat untuk Pelajar
+          </h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">
+            Dari siswi SMK Telkom Malang kelas X TKJ 2 untuk seluruh teman-teman pelajar: jadikan kata-kata ini penguat langkahmu saat menghadapi tugas dan ujian.
+          </p>
+        </div>
+
+        <!-- 3 Inspiring Quote Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          
+          <div class="pink-card p-6 bg-white relative flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="text-3xl text-pink-400 font-serif-title">“</div>
+              <h3 class="font-heading font-bold text-lg text-[#331B29]">
+                Bersaing Hanya Dengan Dirimu Kemarin
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+                "Kamu tidak perlu membandingkan kecepatanmu dengan orang lain. Setiap halaman buku yang kamu pelajari dan setiap kesulitan yang kamu selesaikan adalah anak tangga nyata menuju impian besarmu."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-pink-100 flex items-center gap-2 text-xs text-pink-600 font-semibold">
+              <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+              <span>Fokus Pada Langkahmu</span>
+            </div>
+          </div>
+
+          <div class="pink-card p-6 bg-white relative flex flex-col justify-between border-pink-300 shadow-md">
+            <div class="space-y-3">
+              <div class="text-3xl text-pink-500 font-serif-title">“</div>
+              <h3 class="font-heading font-bold text-lg text-[#331B29]">
+                Rasa Lelah yang Akan Terbayar Lunas
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+                "Masa depan tidak ditentukan oleh dari mana kamu memulainya, tetapi oleh seberapa konsisten usahamu. Lelah belajar hari ini kelak akan terbayar lunas dengan senyum bangga orang-orang yang kamu cintai."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-pink-100 flex items-center gap-2 text-xs text-pink-600 font-semibold">
+              <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+              <span>Harapan &amp; Ketekunan</span>
+            </div>
+          </div>
+
+          <div class="pink-card p-6 bg-white relative flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="text-3xl text-pink-400 font-serif-title">“</div>
+              <h3 class="font-heading font-bold text-lg text-[#331B29]">
+                Jangan Takut Berbuat Salah
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+                "Jangan biarkan rasa takut salah menghentikan langkahmu. Kesalahan saat belajar adalah bukti paling kuat bahwa kamu sedang berani mencoba hal baru yang belum pernah kamu tahu."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-pink-100 flex items-center gap-2 text-xs text-pink-600 font-semibold">
+              <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+              <span>Keberanian Belajar</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4 Tips Belajar Efektif Favorit Belva -->
+        <div class="pink-card p-6 sm:p-8 bg-white border-pink-200">
+          <h4 class="font-heading font-bold text-lg text-[#331B29] mb-4 flex items-center gap-2">
+            <i data-lucide="lightbulb" class="w-5 h-5 text-pink-500"></i>
+            4 Tips Belajar Efektif Favorit Belva (X TKJ 2)
+          </h4>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs text-slate-600">
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-100">
+              <strong class="text-pink-800 block font-semibold mb-1">1. Aturan 15 Menit Pertama</strong>
+              Rasa malas seringkali hanya menipu di awal. Begitu kamu mulai membaca selama 15 menit, konsentrasi akan mengalir dengan sendirinya.
+            </div>
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-100">
+              <strong class="text-pink-800 block font-semibold mb-1">2. Ciptakan Ruang Belajar Nyaman</strong>
+              Meja yang rapi, catatan berwarna pink yang bersih, dan wewangian lembut membuat mood belajarmu jauh lebih fokus.
+            </div>
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-100">
+              <strong class="text-pink-800 block font-semibold mb-1">3. Pahami Alur Konsepnya</strong>
+              Jangan hanya terpaku menghafal. Coba hubungkan materi pelajaran dengan peristiwa sehari-hari agar lebih mudah dipahami.
+            </div>
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-100">
+              <strong class="text-pink-800 block font-semibold mb-1">4. Tidur yang Cukup &amp; Berkualitas</strong>
+              Otak menyimpan memori jangka panjang saat kita tidur nyenyak. Hindari memaksakan begadang demi performa yang prima.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION INTERAKTIF: GUESTBOOK & KIRIM PESAN UNTUK BELVA -->
+    <section id="kirim-pesan" class="py-20 bg-white border-t border-pink-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Formulir Kirim Pesan Interaktif -->
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <span class="badge-pink mb-2">
+                <i data-lucide="mail-heart" class="w-3.5 h-3.5"></i>
+                Kotak Pesan Interaktif
+              </span>
+              <h2 class="font-heading text-3xl font-extrabold text-[#331B29]">
+                Kirimkan Pesan Manis untuk Belva
+              </h2>
+              <p class="text-sm text-slate-600 mt-2">
+                Punya kata-kata penyemangat, cerita tentang sekolahmu, atau sekadar ingin menyapa Belva? Tuliskan di sini dan pesanmu akan langsung tampil di dinding pesan!
+              </p>
+            </div>
+
+            <form class="message-send-form pink-card p-6 sm:p-8 bg-white space-y-4">
+              
+              <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+                  Nama Kamu / Panggilan <span class="text-pink-600">*</span>
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-pink-400">
+                    <i data-lucide="user" class="w-4 h-4"></i>
+                  </div>
+                  <input 
+                    type="text" 
+                    name="sender_name" 
+                    required 
+                    placeholder="Contoh: Sahabat Moklet atau Nama Kamu" 
+                    class="w-full pl-10 pr-4 py-2.5 bg-pink-50/40 border border-pink-200 rounded-xl text-sm text-[#331B29] focus:outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition"
+                  >
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+                  Kategori Pesan <span class="text-pink-600">*</span>
+                </label>
+                <select 
+                  name="category" 
+                  class="w-full px-4 py-2.5 bg-pink-50/40 border border-pink-200 rounded-xl text-sm text-[#331B29] focus:outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition"
+                >
+                  <option value="Semangat Belajar 📚">Semangat Belajar 📚</option>
+                  <option value="Salam Pertemanan 🌸">Salam Pertemanan 🌸</option>
+                  <option value="Teman SMK Telkom 🏫">Teman SMK Telkom 🏫</option>
+                  <option value="Apresiasi Website ✨">Apresiasi Website ✨</option>
+                  <option value="Pertanyaan & Diskusi 💭">Pertanyaan &amp; Diskusi 💭</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
+                  Isi Pesanmu <span class="text-pink-600">*</span>
+                </label>
+                <textarea 
+                  name="message_text" 
+                  rows="4" 
+                  required 
+                  placeholder="Tuliskan ucapan, doa, semangat belajar, atau pesan apa pun untuk Belva..." 
+                  class="w-full p-3.5 bg-pink-50/40 border border-pink-200 rounded-xl text-sm text-[#331B29] focus:outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition resize-y"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit" 
+                class="btn-pink w-full py-3 text-sm font-bold shadow-md cursor-pointer"
+              >
+                <span>Kirimkan Pesan Sekarang</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+
+              <p class="text-[11px] text-pink-600 text-center font-medium">
+                💌 Privasi aman: Tanpa memerlukan nomor telepon maupun email!
+              </p>
+            </form>
+          </div>
+
+          <!-- Dinding Pesan (Guestbook Wall) -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-heading font-bold text-lg text-[#331B29] flex items-center gap-2">
+                <i data-lucide="message-square-heart" class="w-5 h-5 text-pink-500"></i>
+                Dinding Pesan Hangat untuk Belva
+              </h3>
+              <span class="text-xs bg-pink-100 text-pink-700 px-2.5 py-0.5 rounded-full font-semibold">Tersimpan Interaktif</span>
+            </div>
+            
+            <p class="text-xs text-slate-500">
+              Pesan yang dikirimkan melalui formulir akan langsung muncul di dinding ini:
+            </p>
+
+            <!-- Container for rendered notes -->
+            <div class="guest-messages-container space-y-3 max-h-[460px] overflow-y-auto pr-1">
+              <!-- Dynamically populated via main.js -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div id="success-modal" class="hidden fixed inset-0 z-50 items-center justify-center p-4 modal-overlay">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border border-pink-200 relative animate-soft-float">
+      
+      <div class="w-16 h-16 rounded-full bg-pink-100 text-pink-600 mx-auto flex items-center justify-center mb-4 text-2xl shadow-inner">
+        🌸
+      </div>
+
+      <h3 class="font-heading text-2xl font-bold text-[#331B29] mb-2">Pesan Berhasil Terkirim!</h3>
+      
+      <p class="text-sm text-slate-600 leading-relaxed mb-6">
+        Terima kasih banyak, <strong id="display-sender-name" class="text-pink-600"></strong>! Pesan manismu telah diterima dan sudah terpajang di dinding pesan website Belva.
+      </p>
+
+      <button id="close-modal-btn" type="button" class="btn-pink w-full py-3 text-sm cursor-pointer font-bold">
+        <span>Tutup &amp; Lihat Pesan Saya</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- FOOTER (NO PHONE, NO ADDRESS, NO EMAIL AS PER REQUIREMENT #7) -->
+  <footer class="bg-white border-t border-pink-100 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        
+        <!-- Brand Info -->
+        <div class="md:col-span-6 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-pink-500 flex items-center justify-center text-white">
+              <i data-lucide="heart" class="w-4 h-4 fill-white"></i>
+            </div>
+            <span class="font-heading font-extrabold text-[#331B29] tracking-tight text-base">BELVA DELINDA</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 max-w-md leading-relaxed">
+            Website personal resmi Belva (Ratu Chiquintana Belva Delinda), siswi SMK Telkom Malang kelas X TKJ 2. Ruang berbagi inspirasi, kata-kata bermanfaat untuk pelajar, dan apresiasi karya bernuansa soft pink.
+          </p>
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-pink-50 text-pink-700 text-xs font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-pink-500"></span>
+            Siap untuk Deployment Vercel
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-pink-700 font-heading">Menu Halaman</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="text-slate-600 hover:text-pink-600 transition-colors">Halaman Utama</a></li>
+            <li><a href="profil.html" class="text-slate-600 hover:text-pink-600 transition-colors">About Me &amp; Profil</a></li>
+            <li><a href="kontak.html" class="text-slate-600 hover:text-pink-600 transition-colors">Kirim Pesan</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Channels (Handles only - NO phone, NO email, NO address) -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-pink-700 font-heading">Kanal Komunikasi Resmi</h4>
+          <p class="text-xs text-slate-500">
+            Terhubung melalui media sosial resmi Belva:
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-pink-50 hover:bg-pink-100 text-pink-600 flex items-center justify-center transition-colors" title="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-pink-50 hover:bg-pink-100 text-pink-600 flex items-center justify-center transition-colors" title="LinkedIn">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-pink-50 hover:bg-pink-100 text-pink-600 flex items-center justify-center transition-colors" title="Twitter / X">
+              <i data-lucide="twitter" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-pink-100 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-pink-400">
+        <p>&copy; 2026 Belva (Ratu Chiquintana Belva Delinda) &bull; SMK Telkom Malang X TKJ 2.</p>
+        <p>Aesthetic Soft Pink Light Theme &bull; Dibuat dengan cinta 🌸</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-top-btn" class="hidden fixed bottom-6 right-6 w-11 h-11 rounded-full bg-pink-500 text-white shadow-lg hover:bg-pink-600 transition-all items-center justify-center z-40 focus:outline-none" aria-label="Kembali ke atas">
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

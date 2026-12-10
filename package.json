@@ -1,0 +1,17 @@
+{
+  "name": "web-profil-modern",
+  "version": "1.0.0",
+  "description": "Website profil modern, responsif, dan elegan bertema light theme, siap di-deploy ke Vercel.",
+  "scripts": {
+    "start": "serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "profile",
+    "light-theme",
+    "vercel",
+    "modern-web"
+  ],
+  "author": "Tim Kreatif & Pengembang",
+  "license": "MIT"
+}
